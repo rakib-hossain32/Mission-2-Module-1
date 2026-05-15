@@ -1,0 +1,143 @@
+[
+    {
+        "id": 1,
+        "name": "Product 1",
+        "price": 10
+    },
+    {
+        "id": 2,
+        "name": "Product 2",
+        "price": 20
+    },
+    {
+        "success": true,
+        "message": "Reservation retrieved successfully!",
+        "data": {
+            "id": "7212888a-c144-4341-a42b-200db428caa6",
+            "reservationNumber": "375141",
+            "checkInDate": "2026-04-14T18:00:00.000Z",
+            "checkOutDate": "2026-04-28T18:00:00.000Z",
+            "totalNights": 14,
+            "reference": "Similique voluptatem",
+            "hotelRemarks": "Natus pariatur Quos",
+            "guestRemarks": "Eos veniam facilis",
+            "hasAirportPickup": true,
+            "hasAirportDrop": false,
+            "flightInfo": "Aliquam dolor dolore",
+            "negotiatedRate": "953",
+            "discountAmount": "13",
+            "serviceChargeAmount": "20",
+            "vatAmount": "5",
+            "totalRoomRent": "966",
+            "totalAmount": "1012",
+            "additionalChargeAmount": "8",
+            "cityChargeAmount": "7",
+            "createdAt": "2026-04-22T09:18:31.261Z",
+            "creator": {
+                "name": "Obeo Hotel"
+            },
+            "updator": null,
+            "company": {
+                "id": "3789efc5-ef33-4328-8b9e-68c9bd438065",
+                "name": "Puckett and Ramos Associates"
+            },
+            "marketSegment": null,
+            "mealPlan": null,
+            "classification": {
+                "id": "c4a603d7-30e5-4501-82de-13bd0304c3e9",
+                "name": "VIP"
+            },
+            "discountType": {
+                "id": "31563983-aed8-4a39-8a33-5844cd64a628",
+                "name": "Fixed"
+            },
+            "serviceChargeType": {
+                "id": "31563983-aed8-4a39-8a33-5844cd64a628",
+                "name": "Fixed"
+            },
+            "reservationMode": {
+                "id": "484cbadd-5161-4217-8318-7b1504b99b8c",
+                "name": "Walking"
+            },
+            "reservationStatus": {
+                "id": "fe41336e-2779-45ee-b3ce-4c35d0c1836f",
+                "name": "RESERVED"
+            },
+            "currencyType": {
+                "id": "235922b2-f7db-4417-8096-e46dd442187d",
+                "code": "BD",
+                "conversionRate": "0"
+            },
+            "guest": {
+                "id": "72511de2-fb25-435e-8a84-c8f4d0303eac",
+                "title": "Mr.",
+                "firstName": "Hayfa",
+                "lastName": "Patton",
+                "email": "cewoq@mailinator.com",
+                "phone": "+1 (226) 103-9364",
+                "address": null,
+                "city": null,
+                "zipCode": null,
+                "country": {
+                    "id": "55ba2744-2a64-4bff-b872-67baa774b145",
+                    "name": "Bangladesh"
+                }
+            },
+            "reservationRooms": [
+                {
+                    "id": "e78f9b04-b673-4ce6-badd-d72c5f0a5ee3",
+                    "extraPerson": 26,
+                    "extraBedFee": "7",
+                    "childAges": [
+                        "4",
+                        "6"
+                    ],
+                    "room": {
+                        "id": "caa4a2a7-7a79-41a8-93c4-d49c4a4ba5e5",
+                        "roomNumber": "154",
+                        "code": null,
+                        "roomName": "Remedios Odonnell",
+                        "bedCount": 62,
+                        "ratePerNight": 69,
+                        "roomOccupency": 27,
+                        "hasAc": true,
+                        "description": "Id sint quas sunt pe",
+                        "roomType": {
+                            "name": "Single",
+                            "description": "",
+                            "baseRate": 500
+                        }
+                    }
+                }
+            ],
+            "reservationServices": [
+                {
+                    "serviceAmount": "12",
+                    "serviceStartDate": null,
+                    "serviceEndDate": null,
+                    "service": {
+                        "id": "ef947abd-f3bb-4c14-b104-af76639857ee",
+                        "name": "Laundry",
+                        "serviceRate": "0"
+                    }
+                }
+            ],
+            "hotel": {
+                "name": "Obeo Hotel",
+                "phone": "+8801735238409",
+                "email": "hotel@gmail.com",
+                "hotelAddress": {
+                    "street": "Aziz Moholla Road, Aziz Moholla, Mohammadpur, Dhaka, Dhaka Metropolitan, Dhaka District, Dhaka Division, 1207, Bangladesh",
+                    "city": "Dhaka",
+                    "country": "Bangladesh",
+                    "zipCode": "1207"
+                }
+            }
+        }
+    },
+    {
+        "id": 1778661159122,
+        "name": "product 4",
+        "price": 23
+    }
+]
